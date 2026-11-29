@@ -16,10 +16,14 @@ Enjoy learning, but no excution. Enjoying learning without executing is a classi
 
 ## The Growth Cycle
 
-### Reflect – Know where you stand
+The first step is to **recongnize the Problems** that hold you back from being the person you want to be, but don't try to fix these problems all at once, instead solve them one by one with this cycle. The second step is to **design a solution and execute it**. The third step is to **measure the outcome** in the real word, and **refine the solution** according to the feedback. The final step in this loop is to reward yourself for positive testing feedback. For me, the problem that I choose to fix is English.
 
-### Do – Get out of your comfort zone
+## English
 
-### Learn – Fail and try again
+Solution: use echo method to practice my english for 20 mins every morning.
 
-## English Learning as A Test Case
+Test: fluency in the meeting, coversation with others.
+
+Reward: 
+
+Let's see if this cycle works after three months.
