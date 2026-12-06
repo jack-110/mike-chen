@@ -27,6 +27,7 @@ The biggest problem with my English is that I can't speak fluently, and choose a
 Solution: listen and read more. 
 - For each morning, spending half hour to listen podcasts/vidoes and use echo method to repeat.
 - For each evening, spending one hour to write or chat online.
+- Memory in chunks, parashes and setences, not just the words.
 
 Test: fluency in the meetings, coversations with others.
 
