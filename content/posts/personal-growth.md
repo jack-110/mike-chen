@@ -22,10 +22,12 @@ For me, I am a very medicore software engineer. Know a little about English, sof
 
 ## English
 
-The biggest problem with my English is that I am limited both in what I can express and in how I express it, which is caused by the limited and homogeneous input resources. 
+The biggest problem with my English is that I can't speak fluently, and choose and connect the right words fluently, which is caused by low frenquency of speaking English and the limited and homogeneous input resources.
 
-Solution: listen and read more. And for podcasts/videos, use echo method to repete the word in the morning for half hour, and write the summary of the words for half hour in the evening. And spend another half hour to write something else that I want to express.
+Solution: listen and read more. 
+- For each morning, spending half hour to listen podcasts/vidoes and use echo method to repeat.
+- For each evening, spending one hour to write or chat online.
 
-Test: fluency in the meeting, coversation with others.
+Test: fluency in the meetings, coversations with others.
 
-Let's see if this cycle works after three months.
+Let's see if this cycle works after three months from now 2026-12-06.
